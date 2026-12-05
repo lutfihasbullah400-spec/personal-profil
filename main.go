@@ -35,9 +35,9 @@ type Profile struct {
 
 func newProfile() Profile {
 	return Profile{
-		Name:     "LUTFI HASBULLAH ,
+		Name:     "LUTFI HASBULLAH" ,
 		Role:     "Go Learner & Aspiring Backend Developer",
-		Initials: "RGP",
+		Initials: "GANS",
 		About:    "Halo! Saya sedang belajar Go dan membangun project backend menggunakan Go.",
 
 		Skills: []string{
